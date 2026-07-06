@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**ByteByBody/ByteByBody** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Abdallah 👋
 
-Here are some ideas to get you started:
+I'm a Python developer from Egypt who enjoys building AI tools, automation, Telegram bots, and Linux applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  What I'm working on
+
+-  AI-powered applications
+-  Python automation
+-  Telegram bots
+-  Linux desktop utilities
+
+##  Tech Stack
+
+- Python
+- Linux
+- Git
+- Docker (Learning)
+- SQLite
+- APIs
+- Telegram Bot API
