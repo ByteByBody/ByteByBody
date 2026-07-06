@@ -1,21 +1,25 @@
-
 # Hi, I'm Abdallah 👋
 
-I'm a Python developer from Egypt who enjoys building AI tools, automation, Telegram bots, and Linux applications.
+I'm a Python developer from Egypt passionate about building software that automates real-world tasks.
 
-##  What I'm working on
+My main interests are:
 
--  AI-powered applications
--  Python automation
--  Telegram bots
--  Linux desktop utilities
+- 🤖 Artificial Intelligence
+- 🐍 Python
+- 💬 Telegram Bots
+- 🐧 Linux
+- ⚡ Automation
 
-##  Tech Stack
+Currently working toward becoming a freelance software developer while building open-source projects.
 
-- Python
-- Linux
-- Git
-- Docker (Learning)
-- SQLite
-- APIs
-- Telegram Bot API
+## Current Focus
+
+- AI Business Assistant
+- Python Automation
+- Linux Applications
+
+## Tech
+
+Python • Git • Linux • SQLite • APIs • Docker 
+
+Thanks for stopping by!
