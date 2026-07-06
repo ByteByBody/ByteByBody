@@ -4,11 +4,11 @@ I'm a Python developer from Egypt passionate about building software that automa
 
 My main interests are:
 
-- 🤖 Artificial Intelligence
-- 🐍 Python
-- 💬 Telegram Bots
-- 🐧 Linux
-- ⚡ Automation
+- Artificial Intelligence
+- Python
+- Telegram Bots
+- Linux
+- Automation
 
 Currently working toward becoming a freelance software developer while building open-source projects.
 
